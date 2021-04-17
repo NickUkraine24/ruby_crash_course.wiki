@@ -3,7 +3,7 @@
 2. Create an array with the name of `food` with these values: “bacon”, “orange”, “apple”.
 3. Get the **first** element of the `food` array:
     - https://ruby-doc.org/core-3.0.0/Array.html
-4. Get the **last** elements of the `food` array.
+4. Get the **last** element of the `food` array.
 5. Add a new element into the **array**: `yogurt`.
 6. Create a **hash** with 3 key/value pairs representing **country codes** (like ES) & their **country names** (like Spain).
 7. Create a **string** with name `course`:
