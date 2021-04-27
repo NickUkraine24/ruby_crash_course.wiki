@@ -1,7 +1,7 @@
 # HW
 - Before doing HW, please merge with the `main` branch.
 0. Create a file with the name `hw3.1`.
-1. Read `test_file_hw_3.1.rb` file and get `Hello World` data from file.
+1. Read `test_file_hw_3.1.txt` file and get `Hello World` data from file.
 2. Get `Time` now and print in the **format**: `YYYY-mm-dd H:M` format like `2021-02-26 09:21 pm`.
 3. Write an exception with a message **"This person is not developer"** for custom error when in **person** hash are value `mentor` **and** key `position`:
 ```
