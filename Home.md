@@ -1,1 +1,7 @@
-Welcome to the ruby_crash_course wiki!
+# Welcome to the ruby_crash_course wiki!
+
+## Exercises for homework:
+- [Lesson 1.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-1.2)
+- [Lesson 2.1](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-2.1)
+- [Lesson 2.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-2.2)
+- [Lesson 3.1](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-3.1)
