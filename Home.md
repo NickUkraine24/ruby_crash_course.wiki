@@ -9,3 +9,4 @@
 - [Lesson 4.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-4.2)
 - [Lesson 5.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-5.2)
 - [Lesson 6.1](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-6.1)
+- [Lesson 6.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-6.2)
