@@ -1,7 +1,8 @@
 # HW
 1. Install **Ruby on Rails** framework by the `5.2.6` version.
 2. Create **rails** app with the name `toy_app`.
-3. Read about `MVC`.
+3. Create a repository in GitHub and push the `toy_app` project in **your own** repository.
+4. Read about `MVC`.
 
 # Commands
 - check **Ruby** version:
@@ -33,3 +34,5 @@
 - HTTP response status codes: [https://developer.mozilla.org/en-US/docs/Web/HTTP/Status](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 - Ruby on Rails - Directory Structure: [https://www.tutorialspoint.com/ruby-on-rails/rails-directory-structure.htm](https://www.tutorialspoint.com/ruby-on-rails/rails-directory-structure.htm)
 - Ruby on Rails - Framework (about MVC): [https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm](https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm)
+- Create a repo: [https://docs.github.com/en/github/getting-started-with-github/quickstart/create-a-repo](https://docs.github.com/en/github/getting-started-with-github/quickstart/create-a-repo)
+- Create a repo Video (Russian): [t.ly/gwpA](https://www.youtube.com/watch?v=07fp9JGP1cM&ab_channel=Monsterlessons)
