@@ -39,3 +39,4 @@
 
 # Notes
 - Your own repository with the `toy_app` project shouldn't consist of **archive** file or **one or two** non-understandable file.
+- Your own repository with the `toy_app` project should be a `public`.
