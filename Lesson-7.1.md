@@ -36,3 +36,6 @@
 - Ruby on Rails - Framework (about MVC): [https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm](https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm)
 - Create a repo: [https://docs.github.com/en/github/getting-started-with-github/quickstart/create-a-repo](https://docs.github.com/en/github/getting-started-with-github/quickstart/create-a-repo)
 - Create a repo Video (Russian): [t.ly/gwpA](https://www.youtube.com/watch?v=07fp9JGP1cM&ab_channel=Monsterlessons)
+
+# Notes
+- Your own repository with the `toy_app` project shouldn't consist of **archive** file or **one or two** non-understandable file.
