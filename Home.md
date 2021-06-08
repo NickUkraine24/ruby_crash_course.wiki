@@ -16,3 +16,4 @@
   - [Lesson 7.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-7.2)
   - [Lesson 8.1](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-8.1)
   - [Lesson 8.2](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-8.2)
+  - [Lesson 9.1](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-9.1)
