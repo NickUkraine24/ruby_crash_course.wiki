@@ -7,6 +7,6 @@
 - Merge with [`main` branch](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-1.2#git).
 
 # Links
-- Ruby Access Control Basics: Public vs Private vs Protected methods [t.ly/5OLE](https://www.youtube.com/watch?v=PX2nYhKlVv4&t=103s&ab_channel=JesusCastello)
+- Ruby Access Control Basics: Public vs Private vs Protected methods [t.ly/5OLE](https://youtu.be/PX2nYhKlVv4)
 - Ruby Convention [https://www.fincher.org/tips/Languages/Ruby/](https://www.fincher.org/tips/Languages/Ruby/)
 - Ruby Blocks [https://www.tutorialspoint.com/ruby/ruby_blocks.htm](https://www.tutorialspoint.com/ruby/ruby_blocks.htm)
